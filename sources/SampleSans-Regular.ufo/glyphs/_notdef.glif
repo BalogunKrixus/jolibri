@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name=".notdef" format="2">
+  <advance width="543"/>
+  <outline>
+    <contour>
+      <point x="50" y="0" type="line"/>
+      <point x="493" y="0" type="line"/>
+      <point x="493" y="685" type="line"/>
+      <point x="50" y="685" type="line"/>
+    </contour>
+    <contour>
+      <point x="98" y="53" type="line"/>
+      <point x="98" y="632" type="line"/>
+      <point x="443" y="632" type="line"/>
+      <point x="443" y="53" type="line"/>
+    </contour>
+  </outline>
+</glyph>
