@@ -39,9 +39,9 @@
     <key>openTypeHheaLineGap</key>
     <integer>0</integer>
     <key>openTypeNameDescription</key>
-    <string>A hand-drawn display typeface with flared stems, leaning counters and diamond punctuation.</string>
+    <string>A dancing display typeface by a Yoruba designer from Nigeria and a Colombian designer, blending the boldness and flamboyance of both cultures: flared stems, leaning counters and diamond punctuation.</string>
     <key>openTypeNameDesigner</key>
-    <string>Christopher Balogun</string>
+    <string>Christopher Balogun, Mateo España Portilla</string>
     <key>openTypeNameDesignerURL</key>
     <string>https://github.com/BalogunKrixus</string>
     <key>openTypeNameLicense</key>
@@ -49,7 +49,7 @@
     <key>openTypeNameLicenseURL</key>
     <string>https://openfontlicense.org</string>
     <key>openTypeNameManufacturer</key>
-    <string>Christopher Balogun</string>
+    <string>Christopher Balogun, Mateo España Portilla</string>
     <key>openTypeNameManufacturerURL</key>
     <string>https://github.com/BalogunKrixus</string>
     <key>openTypeOS2Panose</key>

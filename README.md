@@ -2,7 +2,7 @@
 
 ![Sample Sans specimen](documentation/image1.png)
 
-Sample Sans (working name) is a hand-drawn display typeface with flared stems, leaning counters and diamond punctuation. It is designed for headlines, posters and other large sizes, and is being developed for release on [Google Fonts](https://fonts.google.com).
+Sample Sans (working name) is a display typeface where two cultures meet on the dance floor. It is designed by Christopher Balogun, a Yoruba designer from Nigeria, and Mateo España Portilla, a designer from Colombia, who set out to bring the boldness and flamboyance of both their cultures into one set of letters. Flared stems, leaning counters and a bouncing rhythm make the letters dance, and diamond punctuation adds a flourish. It is designed for headlines, posters and other large sizes, and is being developed for release on [Google Fonts](https://fonts.google.com).
 
 ![Sample Sans character set](documentation/image2.png)
 
@@ -10,7 +10,8 @@ Sample Sans (working name) is a hand-drawn display typeface with flared stems, l
 
 Early development. Version 1.000 is the first draft: one Regular style covering basic Latin (ASCII) plus common punctuation and currency symbols. Work in progress:
 
-- Extend the character set to [GF Latin Core](https://github.com/googlefonts/glyphsets) (accented letters for about 200 languages)
+- Extend the character set to [GF Latin Core](https://github.com/googlefonts/glyphsets) (accented letters for about 200 languages, including Spanish)
+- Add the extra letters Yoruba needs (Ẹ ẹ Ọ ọ Ṣ ṣ Ḿ ḿ Ǹ ǹ and combining marks)
 - Clean up outlines and harmonise the weight of symbols with the letters
 - Choose the final family name
 
@@ -45,4 +46,4 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. Thi
 
 ## Credits
 
-Designed by Christopher Balogun. See `AUTHORS.txt` and `CONTRIBUTORS.txt`.
+Designed by Christopher Balogun and Mateo España Portilla. See `AUTHORS.txt` and `CONTRIBUTORS.txt`.
