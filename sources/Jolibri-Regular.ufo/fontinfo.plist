@@ -7,11 +7,11 @@
     <key>capHeight</key>
     <integer>690</integer>
     <key>copyright</key>
-    <string>Copyright 2026 The Sample Sans Project Authors (https://github.com/BalogunKrixus/samplesans)</string>
+    <string>Copyright 2026 The Jolibri Project Authors (https://github.com/BalogunKrixus/jolibri)</string>
     <key>descender</key>
     <integer>-418</integer>
     <key>familyName</key>
-    <string>Sample Sans</string>
+    <string>Jolibri</string>
     <key>guidelines</key>
     <array/>
     <key>italicAngle</key>
@@ -148,7 +148,7 @@
     <key>postscriptWeightName</key>
     <string>Book</string>
     <key>styleMapFamilyName</key>
-    <string>Sample Sans</string>
+    <string>Jolibri</string>
     <key>styleMapStyleName</key>
     <string>regular</string>
     <key>styleName</key>

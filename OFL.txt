@@ -1,4 +1,4 @@
-Copyright 2026 The Sample Sans Project Authors (https://github.com/BalogunKrixus/samplesans)
+Copyright 2026 The Jolibri Project Authors (https://github.com/BalogunKrixus/jolibri)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

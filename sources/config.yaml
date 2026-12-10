@@ -1,7 +1,7 @@
-# Build configuration for Sample Sans (working name).
+# Build configuration for Jolibri.
 # See https://github.com/googlefonts/gftools/blob/main/Lib/gftools/builder/__init__.py
 sources:
-  - SampleSans-Regular.ufo
-familyName: "Sample Sans"
+  - Jolibri-Regular.ufo
+familyName: "Jolibri"
 buildVariable: false
 buildOTF: false
